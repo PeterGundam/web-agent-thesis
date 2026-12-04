@@ -40,3 +40,6 @@ mind2web_subcategory_analysis.json
 structure_fairness_results.json
 
 # Keep source files, requirements.txt, package.json and package-lock.json tracked.
+
+# Local synthetic context-probe results
+/ollama-context-probe-*.json

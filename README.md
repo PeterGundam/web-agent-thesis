@@ -725,3 +725,43 @@ Elementauswahl und Aktionsausführung.
 Für das Forschungsziel werden deshalb die beiden Genauigkeiten sowie der
 Tokenverbrauch jeweils nach Fragetyp und Repräsentation berichtet. Die Angabe der
 ausgewerteten Paare und der ausgeschlossenen API-Fehler gehört zu diesen Ergebnissen.
+
+### Ollama-Kontextgrenze isoliert prüfen
+
+Im lokalen Mind2Web-Lauf meldeten alle HTML-Anfragen 2.050 Prompttokens. Der
+folgende Diagnoselauf prüft das Verhalten des **aktuellen lokalen Servers**.
+Er verwendet synthetischen Text, keine Webseiten und keine Mind2Web-Daten,
+und verändert keine alten Ergebnisse:
+
+```bash
+ollama list
+npm run probe:ollama-context
+```
+
+Der Test sendet je eine kurze und lange Eingabe an den bislang verwendeten
+OpenAI-kompatiblen Endpunkt ohne explizites Kontextlimit und danach an
+Ollamas native Generate-API mit angeforderten 2.048 und 8.192 Kontexttokens.
+Alle sechs Anfragen verwenden dasselbe Modell (Standard: `llama3.1:8b`;
+überschreibbar per `MODEL_NAME`). Der Lauf ist auf Loopback begrenzt.
+Für einen abweichenden lokalen Port kann `CONTEXT_PROBE_URL` gesetzt werden;
+`CONTEXT_PROBE_LOW`, `CONTEXT_PROBE_HIGH` und `CONTEXT_PROBE_PADDING` ändern
+die beiden nativen Kontextgrößen bzw. die Zahl der Füllzeilen der langen Probe.
+
+Die JSON-Datei enthält Eingabelänge in Bytes, Prompt-Hash, gemeldete Prompt-
+und Antworttokens, Antwortstatus und Treffer für Kontrollwerte am Anfang,
+in der Mitte und am Ende. API-Fehler werden getrennt gespeichert und ergeben
+Exit-Code 2. Ohne Tokenmessung steht `null`, nicht 0. Bestehende Dateien werden
+nicht überschrieben.
+
+**Auswertung:** Zuerst die kurze Probe als Positivkontrolle prüfen. Wenn die
+lange Probe beim kleinen Kontext weniger Prompttokens meldet oder Kontrollwerte
+verliert und die größere Einstellung sie wiederherstellt, ist das ein Hinweis
+auf Kontextbegrenzung. Ein fehlender Kontrollwert allein kann auch ein Modell-
+oder Formatfehler sein. Bleibt der Befund uneindeutig, Fülllänge ändern und
+Serverkonfiguration prüfen. Die Endpunkte können Eingaben unterschiedlich
+verarbeiten; diese Probe misst weder HTML-/ARIA-Qualität noch beweist sie eine
+Kürzung im historischen Lauf. Für einen neuen Studienlauf Modellversion,
+Kontextkonfiguration und dieselbe Fallmenge festhalten.
+
+API-Referenzen: [Generate](https://docs.ollama.com/api/generate) und
+[OpenAI-Kompatibilität](https://docs.ollama.com/api/openai-compatibility).
