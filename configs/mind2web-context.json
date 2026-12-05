@@ -1,0 +1,21 @@
+{
+  "cases": [
+    "02_shopping_tesla"
+  ],
+  "formats": [
+    "html",
+    "aria"
+  ],
+  "arms": [
+    {
+      "id": "ctx4096",
+      "model": "thesis-llama-ctx4096",
+      "context": 4096
+    },
+    {
+      "id": "ctx16384",
+      "model": "thesis-llama-ctx16384",
+      "context": 16384
+    }
+  ]
+}

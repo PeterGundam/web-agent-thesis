@@ -3,7 +3,7 @@ const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 function buildPrompt(content, question) {
   return `Here is the content of a webpage:\n\n${content}\n\nQuestion: ${question}\nAnswer with ONLY the value, no explanation, no extra text.`;
 }
-async function askModel({ content, question, baseUrl, model, apiKey, retries = 2, timeoutMs = 120000 }) {
+async function askModel({ content, question, baseUrl, model, apiKey, retries = 2, timeoutMs = 120000, redirect }) {
   const prompt = buildPrompt(content, question);
   const endpoint = baseUrl.replace(/\/$/, '') + '/chat/completions';
   for (let attempt = 0; attempt <= retries; attempt++) {
@@ -16,6 +16,7 @@ async function askModel({ content, question, baseUrl, model, apiKey, retries = 2
         },
         body: JSON.stringify({ model, messages: [{ role: 'user', content: prompt }], temperature: 0 }),
         signal: AbortSignal.timeout(timeoutMs),
+        redirect,
       });
       if (!response.ok) {
         const detail = (await response.text()).slice(0, 500);

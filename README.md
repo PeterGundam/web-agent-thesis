@@ -765,3 +765,67 @@ Kontextkonfiguration und dieselbe Fallmenge festhalten.
 
 API-Referenzen: [Generate](https://docs.ollama.com/api/generate) und
 [OpenAI-Kompatibilität](https://docs.ollama.com/api/openai-compatibility).
+
+### Kontrollierter Mind2Web-Pilot auf denselben Seiten
+
+Der Pilot verwendet die eingecheckten Snapshots und vorhandenen Fragen. Die
+Ausgabe bleibt getrennt von früheren Mind2Web-Läufen. Die Tesla-Seite ist ein
+kleiner Einstieg zur Prüfung des Kontextlimits, kein repräsentativer Datensatz.
+Ihr Ziellabel „Model S“ steht bereits im Aufgabentext. Eine richtige Antwort
+zeigt in diesem Fall **nicht**, dass das Modell den Hinweis auf der Seite fand.
+
+```bash
+npm ci
+npm run pilot:mind2web -- configs/mind2web-context.json --plan
+```
+
+`--plan` benötigt keinen Modellserver. Er zeigt Eingabedateien, SHA-256-Hashes,
+Seitenmerkmale, Bedingungen und Anzahl der Anfragen für die gewählten Fälle.
+`configs/mind2web-context.json` plant acht Anfragen (zwei Aufgaben, zwei
+Formate, zwei Kontextgrößen). `configs/mind2web-three-formats.json` plant zwölf
+und ergänzt `raw.html`: **unbereinigtes gerendertes HTML** aus
+`page.content()`, nicht der unveränderte HTTP-Quelltext.
+
+Für den echten Kontextvergleich nutzt der Pilot durchgehend denselben
+[Ollama-Chat-Endpunkt](https://docs.ollama.com/api/openai-compatibility#setting-the-local-context-size).
+Zwei Aliase mit gleichen Gewichten und gleicher Vorlage unterscheiden sich
+nur im expliziten `num_ctx`. Ein Beispiel bei laufendem lokalem Ollama:
+
+```bash
+ollama pull llama3.1:8b
+for n in 4096 16384; do
+  printf 'FROM llama3.1:8b\nPARAMETER num_ctx %s\n' "$n" > "/tmp/thesis-$n.Modelfile"
+  ollama create "thesis-llama-ctx$n" -f "/tmp/thesis-$n.Modelfile"
+done
+npm run pilot:mind2web -- configs/mind2web-context.json mind2web-pilot-tesla.json
+```
+
+Der Pilot prüft die Alias-Metadaten über `/api/show` und startet nicht, wenn
+die Kontextangaben oder die Gewichte, Vorlage, Systemnachricht oder anderen
+Modellparameter der beiden Kontextbedingungen nicht übereinstimmen.
+Anfragen werden nacheinander gesendet; keine automatischen Wiederholungen.
+Der Bericht wird nach jeder Anfrage aktualisiert und eine vorhandene
+Ergebnisdatei wird nicht überschrieben.
+
+Die Auswertung trennt Elementlabel und Aktionsart, API-Ausfälle und falsche
+Antworten. Format- und Kontextdifferenzen werden nur aus gepaarten Fällen
+berechnet. Prompttoken-Differenzen verlangen gültige Werte auf beiden Seiten.
+Als **beschreibende** Seitenmerkmale werden Tabellen und eine feste Zahl
+potenziell interaktiver DOM-Elemente erfasst (0–24, 25–99, 100+). Das ist
+kein Maß für tatsächliche Sichtbarkeit oder Aufgabenschwierigkeit.
+Ein wörtlicher Labeltreffer ist ein Hinweis für die Fehleranalyse, aber kein
+Nachweis einer eindeutigen Elementzuordnung; bei HTML kann er in Attributen
+liegen. Ob ein konkreter Prompt gekürzt wurde, anhand des Ollama-Serverlogs
+prüfen. Ein gemeldeter Tokenwert allein beweist das nicht.
+
+Für einen Modellvergleich kann als **dritter** Eintrag in `arms` ein lokaler
+Reasoning-Modellalias mit explizitem Kontext von 16.384 hinzugefügt werden,
+z. B. `{"id":"reasoning","model":"thesis-reasoning-ctx16384","context":16384}`.
+Die Auswertung paart diesen Arm mit dem hohen Kontextarm auf denselben
+Fragen und Formaten. Modellwechsel isolieren nicht den Effekt von Reasoning.
+
+Hinweis zur Stichprobe: Unter den 20 eingecheckten Shopping-Seiten wurde bei
+keiner eine Tabelle nach obiger Definition erkannt. Die Tabellen-Auswertung
+ist vorgesehen, für einen echten Tabellenvergleich werden jedoch passende
+zusätzliche Fälle benötigt. Nicht aus dieser Einkaufsstichprobe ableiten,
+wie sich die Formate auf Tabellen verhalten.

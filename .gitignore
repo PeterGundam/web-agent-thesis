@@ -43,3 +43,6 @@ structure_fairness_results.json
 
 # Local synthetic context-probe results
 /ollama-context-probe-*.json
+
+# Scratch experiment reports
+/mind2web-pilot-*.json
