@@ -1,0 +1,2022 @@
+{
+  "label": "Gemma 3 4B",
+  "stats": {
+    "n": 18,
+    "changedAnswer": 1,
+    "changedCorrectness": 1,
+    "equalPromptTokens": 18,
+    "group": {
+      "controls": [
+        {
+          "site": "Menards",
+          "task": "element",
+          "expected": "Departments",
+          "html": "Search",
+          "variant": "Departments",
+          "htmlCorrect": false,
+          "variantCorrect": true
+        },
+        {
+          "site": "Menards",
+          "task": "actiontype",
+          "expected": "HOVER",
+          "html": "CLICK",
+          "variant": "CLICK",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        },
+        {
+          "site": "IKEA",
+          "task": "element",
+          "expected": "Products",
+          "html": "Products",
+          "variant": "Products",
+          "htmlCorrect": true,
+          "variantCorrect": true
+        },
+        {
+          "site": "IKEA",
+          "task": "actiontype",
+          "expected": "CLICK",
+          "html": "CLICK",
+          "variant": "CLICK",
+          "htmlCorrect": true,
+          "variantCorrect": true
+        },
+        {
+          "site": "CarGurus",
+          "task": "element",
+          "expected": "Finance",
+          "html": "Loan Calculator",
+          "variant": "Loan Calculator",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        },
+        {
+          "site": "CarGurus",
+          "task": "actiontype",
+          "expected": "HOVER",
+          "html": "CLICK",
+          "variant": "CLICK",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        }
+      ],
+      "links": [
+        {
+          "site": "Menards",
+          "task": "element",
+          "expected": "Departments",
+          "html": "Search",
+          "variant": "Search",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        },
+        {
+          "site": "Menards",
+          "task": "actiontype",
+          "expected": "HOVER",
+          "html": "CLICK",
+          "variant": "CLICK",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        },
+        {
+          "site": "IKEA",
+          "task": "element",
+          "expected": "Products",
+          "html": "Products",
+          "variant": "Products",
+          "htmlCorrect": true,
+          "variantCorrect": true
+        },
+        {
+          "site": "IKEA",
+          "task": "actiontype",
+          "expected": "CLICK",
+          "html": "CLICK",
+          "variant": "CLICK",
+          "htmlCorrect": true,
+          "variantCorrect": true
+        },
+        {
+          "site": "CarGurus",
+          "task": "element",
+          "expected": "Finance",
+          "html": "Loan Calculator",
+          "variant": "Loan Calculator",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        },
+        {
+          "site": "CarGurus",
+          "task": "actiontype",
+          "expected": "HOVER",
+          "html": "CLICK",
+          "variant": "CLICK",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        }
+      ],
+      "layout": [
+        {
+          "site": "Menards",
+          "task": "element",
+          "expected": "Departments",
+          "html": "Search",
+          "variant": "Search",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        },
+        {
+          "site": "Menards",
+          "task": "actiontype",
+          "expected": "HOVER",
+          "html": "CLICK",
+          "variant": "CLICK",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        },
+        {
+          "site": "IKEA",
+          "task": "element",
+          "expected": "Products",
+          "html": "Products",
+          "variant": "Products",
+          "htmlCorrect": true,
+          "variantCorrect": true
+        },
+        {
+          "site": "IKEA",
+          "task": "actiontype",
+          "expected": "CLICK",
+          "html": "CLICK",
+          "variant": "CLICK",
+          "htmlCorrect": true,
+          "variantCorrect": true
+        },
+        {
+          "site": "CarGurus",
+          "task": "element",
+          "expected": "Finance",
+          "html": "Loan Calculator",
+          "variant": "Loan Calculator",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        },
+        {
+          "site": "CarGurus",
+          "task": "actiontype",
+          "expected": "HOVER",
+          "html": "CLICK",
+          "variant": "CLICK",
+          "htmlCorrect": false,
+          "variantCorrect": false
+        }
+      ]
+    }
+  },
+  "score": {
+    "html": {
+      "element": {
+        "n": 3,
+        "right": 1
+      },
+      "actiontype": {
+        "n": 3,
+        "right": 1
+      }
+    },
+    "controls": {
+      "element": {
+        "n": 3,
+        "right": 2
+      },
+      "actiontype": {
+        "n": 3,
+        "right": 1
+      }
+    },
+    "links": {
+      "element": {
+        "n": 3,
+        "right": 1
+      },
+      "actiontype": {
+        "n": 3,
+        "right": 1
+      }
+    },
+    "layout": {
+      "element": {
+        "n": 3,
+        "right": 1
+      },
+      "actiontype": {
+        "n": 3,
+        "right": 1
+      }
+    },
+    "question_only": {
+      "element": {
+        "n": 3,
+        "right": 0
+      },
+      "actiontype": {
+        "n": 3,
+        "right": 1
+      }
+    },
+    "aria": {
+      "element": {
+        "n": 3,
+        "right": 0
+      },
+      "actiontype": {
+        "n": 3,
+        "right": 1
+      }
+    }
+  },
+  "model": "gemma3:4b",
+  "modelDigest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "modelDetails": {
+    "parent_model": "dhiltgen/gemma3:4b-it-q4_K_M-llamacpp",
+    "format": "gguf",
+    "family": "gemma3",
+    "families": [
+      "gemma3",
+      "clip"
+    ],
+    "parameter_size": "3.9B",
+    "quantization_level": "Q4_K_M",
+    "runner": "llamacpp"
+  },
+  "templateSha256": "e0a42594d802e5d31cdc786deb4823edb8adff66094d49de8fffe976d753e348",
+  "ollamaVersion": "0.40.21",
+  "endpoint": "/api/chat",
+  "referenceSha256": "3cf146141acb7f6c485aa3c14696ba0b595d01718f53de814198d44a22c48408",
+  "context": 8192,
+  "budget": 3500,
+  "options": {
+    "num_ctx": 8192,
+    "temperature": 0,
+    "seed": 42,
+    "num_predict": 64
+  },
+  "pages": [
+    {
+      "id": "06_shopping_menards",
+      "gold": "Departments",
+      "goalAction": "HOVER",
+      "goldInElementQuestion": false,
+      "goldInHtmlExcerpt": true,
+      "goldInStoredAria": true,
+      "clipped": true,
+      "fullProjectedBytes": 42729,
+      "renamedTagOccurrences": {
+        "controls": 55,
+        "links": 34,
+        "layout": 80
+      },
+      "sourceSha256": {
+        "cleanedHtml": "d2e74ae5c2e4f90680bac972ccb4308f282a65f1f0fd19dcd855c18c0ff50235",
+        "aria": "a5e8bbe155097e3efac2a5e672ea18b03c249339ca508cecfa6a2415cbd9e88c",
+        "groundTruth": "adaac9279dfad91d8b08575336af8e8acb951f7e5facd622a8f884e482a68f82"
+      },
+      "inputs": {
+        "html": {
+          "bytes": 3496,
+          "sha256": "db4d5252002d445ddce9ee09c0ded0d83ec09dfa27fb987ec5c140c90456d11f"
+        },
+        "controls": {
+          "bytes": 3225,
+          "sha256": "f8c3dbbdd50241cecb60290f632dfc56e93d58fc7f3938158c9f864e406297ca"
+        },
+        "links": {
+          "bytes": 3496,
+          "sha256": "86bd770f1cf8c774f21b2a404df2016b60ec506b6173df496a622d8ff13d5522"
+        },
+        "layout": {
+          "bytes": 3317,
+          "sha256": "6e1c5c24b4513a800502c77f293758685c328f7be343788745fe78e93ece7bbe"
+        },
+        "question_only": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "aria": {
+          "bytes": 13228,
+          "sha256": "a5e8bbe155097e3efac2a5e672ea18b03c249339ca508cecfa6a2415cbd9e88c"
+        }
+      }
+    },
+    {
+      "id": "11_shopping_ikea",
+      "gold": "Products",
+      "goalAction": "CLICK",
+      "goldInElementQuestion": false,
+      "goldInHtmlExcerpt": true,
+      "goldInStoredAria": true,
+      "clipped": true,
+      "fullProjectedBytes": 40714,
+      "renamedTagOccurrences": {
+        "controls": 19,
+        "links": 64,
+        "layout": 113
+      },
+      "sourceSha256": {
+        "cleanedHtml": "c572b35371c830ccb210e967329375d2e92466c783c3e170d2e8447ba1a827aa",
+        "aria": "e05401d84e5577f0c27f1078bad1a0bbb802b23f59f2f1ff257e6577a8daf56f",
+        "groundTruth": "987f20a725a473f0884e12d41f3c475ef5802694aa7d7ece679a86ac7e477aaa"
+      },
+      "inputs": {
+        "html": {
+          "bytes": 3499,
+          "sha256": "515ef2613245bf35d8d5f8d4139af459b4b6ec428664f4ed7444837279b004ff"
+        },
+        "controls": {
+          "bytes": 3405,
+          "sha256": "896305fa98f0e9c1456fc9b259454bb12efe061f1cbfddbe02b7dfcea69ef482"
+        },
+        "links": {
+          "bytes": 3499,
+          "sha256": "ad52c8c6e4f94a75a66d000c8ba666bb2bd460c427bad6922b525a584379bcba"
+        },
+        "layout": {
+          "bytes": 3231,
+          "sha256": "2f15313ad61c7347b08459066c5ea55f68e95b64fb6a2ce326d4fd8242a16e49"
+        },
+        "question_only": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "aria": {
+          "bytes": 18744,
+          "sha256": "e05401d84e5577f0c27f1078bad1a0bbb802b23f59f2f1ff257e6577a8daf56f"
+        }
+      }
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "gold": "Finance",
+      "goalAction": "HOVER",
+      "goldInElementQuestion": false,
+      "goldInHtmlExcerpt": true,
+      "goldInStoredAria": true,
+      "clipped": true,
+      "fullProjectedBytes": 60465,
+      "renamedTagOccurrences": {
+        "controls": 14,
+        "links": 45,
+        "layout": 105
+      },
+      "sourceSha256": {
+        "cleanedHtml": "b7c3205a30517085f34317e398598ae90ae38f486525c7d8ed1bd51f4db08594",
+        "aria": "d95d3f2d220fdf180acb7bcadab673159436a21b28fe8a3286c984ca2fc3fd0a",
+        "groundTruth": "93be52529b4c93142929c39150a28473774331d5040eb7e641ee6874db1433c2"
+      },
+      "inputs": {
+        "html": {
+          "bytes": 3499,
+          "sha256": "3f0016ccd0763ed4f9d8d4596e6aaf3ed7f9e29b5915f59b2ce58e5a1a138594"
+        },
+        "controls": {
+          "bytes": 3429,
+          "sha256": "e79d1d396694350f6b0ed6fe59a9568c74982d8b52f78d76ed13e4524907d41f"
+        },
+        "links": {
+          "bytes": 3499,
+          "sha256": "67eab0283b006f47855753c8e0069eadea79ce985cc54c3ab4df7451a0e93bd3"
+        },
+        "layout": {
+          "bytes": 3225,
+          "sha256": "96ad0649dfa853af9a39766c86134a0ac77fb29cb33227f086e94d66bb1868b6"
+        },
+        "question_only": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "aria": {
+          "bytes": 23793,
+          "sha256": "d95d3f2d220fdf180acb7bcadab673159436a21b28fe8a3286c984ca2fc3fd0a"
+        }
+      }
+    }
+  ],
+  "variants": [
+    "html",
+    "controls",
+    "links",
+    "layout",
+    "question_only",
+    "aria"
+  ],
+  "planned": [
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "html",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "fdb28f12ed6c3f0422b95e55d1ea7283349370bb370e60bd79704f98ba4d7daf"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "html",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "89cd7c2ee17ac793b0a709a0f11d095f800d1f861bb71bf64a62d349026278fe"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "controls",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "11a0b46490f37d56b5dcae7c1fa98fe75f64003fa9d74782217c975a5f4a1ae6"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "controls",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "0db8f4bc3613f4819394ff7dac39a66dcc9ff258725d32f646bd8ecad225354e"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "links",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "e7128bac906cacd3e157f3d9ab12af48c9b49ce43b707a5592da97f43af719f8"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "links",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "91bc2862c7d79ab7cf81a017fe3757f52e2ea44ab9e7af24c1ee2dbc56162290"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "layout",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "b6dd6fd067e0aa7de9f62d27a14de893d132e7b9b6e0afb5f91fbf9dd6ca0ef1"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "layout",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "b51c2b97330207d90b1a175beba32e097c98c32847c0a6b400dd2ce506eade42"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "question_only",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "dc07dceb3fc62c3b7cb0c7372319eb340bc25e3c28c57ab218f01c366f9f5cb4"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "question_only",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "1e2984b0205ae82316737f7801cef82f475ed3b173454a4df288151a89298aa2"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "aria",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "6b1c909cc8d9941a2dfcecc72dbe9123703a4852ec24be1069bc6ddfcca82ad3"
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "aria",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "8ea8fc3902f01e2c6499e0443022c2a9c7ccabe5858bc25ef549f0ab31cd67d7"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "controls",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "b4a06be4f43a540562650c1b621c10b8f40231f0b9ed92c50561d0c9c8657332"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "controls",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "ca57823d701f9dc318bfbe4f9f50fb3d6ad3e65749b39aea0b1ef8bdadedf44b"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "links",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "9477efe8ce25a5249186b1d88c7ab4554a9d7c47a740920ced6d9a62a98298b6"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "links",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "8d655a6574e476113866bc1eeacd3540ee8d0ef71d321c0d5334da22f760c2a9"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "layout",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "0579198c414e5c6bfcc0c34fb78195e4d775c0a0c0f7478e9de40f5d5fcf64e9"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "layout",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "8fa37a8a92f3c0df7b62486f7e84cae87816fe66c7f1f922c1f5d4a98af39a62"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "question_only",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "67c8dafad57e03c8c506df727fb6d9002d63a0e0d6b725077a0dd324021437dd"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "question_only",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "aacf3c73399ac63ede791209e7649967ff34cc614ab345e723d642cab3b2e3fc"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "aria",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "c8a3fe41b64cb98bb646a624acd391fc756afddc81be168477b51f82b2c6fee8"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "aria",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "ebf53768b71bf18bfd9fab825c4b3515c20a373d3486c12db9dca2c339c61dfc"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "html",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "b1f4b63081e4be3760e6c698a52a0876a556b44860f47cbd4c1a86bbc6743b97"
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "html",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "694751cc57c49f5027202967d745b979d4106747d7f97d58f025907e1680daca"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "links",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "8196e617bfcb9bfa33a53450b68b175439c450753818c48b1fb049f7447b62b6"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "links",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "899d3e12efb42b6677bbf4912c056533502bd855ceaf0714c4d51aa8c8fb9bb6"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "layout",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "b69feeafe59c46b2ae912bfb805c87bfe29a287c54eacb11fd93a5f7518518c4"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "layout",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "be4d7bba0c97fea3f6d699b9a0f7a19bab55f211123e42b61edcec96416d0f14"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "question_only",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "38829bbd9fdabf266e0e14466370f42c07f232b8b0b2d5c9c18fd7507940db60"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "question_only",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "0e36a0a03317e75f92f20ba99a9812cf9ef050dabe6d234d3b60540f79208aa5"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "aria",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "17cead095a2e9b0d050eb4227a214661a02b4c7ac8cb10e51e5bd028b397c044"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "aria",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "0ae251ff4d5c4cbe015e0fa9cccb3bcc00646d3745bb007a0ec568e96c3e1fca"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "html",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "09c1f3691cfab76e6ab08bcd34c244314b46423987338de1dd221916db074af3"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "html",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "5c05fb4d9510a3e9a1536673e2c92d949f26775bf06dac1fabe4931b87d759bb"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "controls",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "5e5373ec9d5cb064717acb7046d7472218e849216fc8c4c2ab81bf0572d15079"
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "controls",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "7012a67be7b0fd34ffeba362309cf1b0fe1351558711600a07ccf59a1b44291a"
+    }
+  ],
+  "signature": "1aee9908ecdd1d5f36558cd47434aa9790c3be7a8da117a38e456e735a7a22dc",
+  "startedAt": "2026-12-07T05:37:12.239Z",
+  "rows": [
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "html",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "fdb28f12ed6c3f0422b95e55d1ea7283349370bb370e60bd79704f98ba4d7daf",
+      "status": "completed",
+      "answer": "Search",
+      "correct": false,
+      "promptTokens": 1449,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 57552
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "html",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "89cd7c2ee17ac793b0a709a0f11d095f800d1f861bb71bf64a62d349026278fe",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 1458,
+      "completionTokens": 2,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 4284
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "controls",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "11a0b46490f37d56b5dcae7c1fa98fe75f64003fa9d74782217c975a5f4a1ae6",
+      "status": "completed",
+      "answer": "Departments",
+      "correct": true,
+      "promptTokens": 1449,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 51224
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "controls",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "0db8f4bc3613f4819394ff7dac39a66dcc9ff258725d32f646bd8ecad225354e",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 1458,
+      "completionTokens": 2,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 3520
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "links",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "e7128bac906cacd3e157f3d9ab12af48c9b49ce43b707a5592da97f43af719f8",
+      "status": "completed",
+      "answer": "Search",
+      "correct": false,
+      "promptTokens": 1449,
+      "completionTokens": 2,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 42494
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "links",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "91bc2862c7d79ab7cf81a017fe3757f52e2ea44ab9e7af24c1ee2dbc56162290",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 1458,
+      "completionTokens": 2,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 4450
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "layout",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "b6dd6fd067e0aa7de9f62d27a14de893d132e7b9b6e0afb5f91fbf9dd6ca0ef1",
+      "status": "completed",
+      "answer": "Search",
+      "correct": false,
+      "promptTokens": 1449,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 50137
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "layout",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "b51c2b97330207d90b1a175beba32e097c98c32847c0a6b400dd2ce506eade42",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 1458,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 5873
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "question_only",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "dc07dceb3fc62c3b7cb0c7372319eb340bc25e3c28c57ab218f01c366f9f5cb4",
+      "status": "completed",
+      "answer": "Progress",
+      "correct": false,
+      "promptTokens": 93,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "api_error",
+          "error": "Ollama /api/chat HTTP 500: {\"error\":\"model runner has unexpectedly stopped, this may be due to resource limitations or an internal error, check ollama server logs for details\"}",
+          "ms": 607
+        },
+        {
+          "status": "completed",
+          "ms": 19781
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "question_only",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "1e2984b0205ae82316737f7801cef82f475ed3b173454a4df288151a89298aa2",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 102,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 2904
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "element",
+      "condition": "aria",
+      "expected": "Departments",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "6b1c909cc8d9941a2dfcecc72dbe9123703a4852ec24be1069bc6ddfcca82ad3",
+      "status": "completed",
+      "answer": "slider",
+      "correct": false,
+      "promptTokens": 3891,
+      "completionTokens": 2,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 107790
+        }
+      ]
+    },
+    {
+      "id": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "aria",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"Look for the cheapest led smart home indoor strip lighting, add it to the cart, and schedule the delivery.\". You have identified the target element: \"Departments\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "8ea8fc3902f01e2c6499e0443022c2a9c7ccabe5858bc25ef549f0ab31cd67d7",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 3900,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 4957
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "controls",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "b4a06be4f43a540562650c1b621c10b8f40231f0b9ed92c50561d0c9c8657332",
+      "status": "completed",
+      "answer": "Products",
+      "correct": true,
+      "promptTokens": 1217,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 33734
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "controls",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "ca57823d701f9dc318bfbe4f9f50fb3d6ad3e65749b39aea0b1ef8bdadedf44b",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": true,
+      "promptTokens": 1226,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 3822
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "links",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "9477efe8ce25a5249186b1d88c7ab4554a9d7c47a740920ced6d9a62a98298b6",
+      "status": "completed",
+      "answer": "Products",
+      "correct": true,
+      "promptTokens": 1217,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 36729
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "links",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "8d655a6574e476113866bc1eeacd3540ee8d0ef71d321c0d5334da22f760c2a9",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": true,
+      "promptTokens": 1226,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 5073
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "layout",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "0579198c414e5c6bfcc0c34fb78195e4d775c0a0c0f7478e9de40f5d5fcf64e9",
+      "status": "completed",
+      "answer": "Products",
+      "correct": true,
+      "promptTokens": 1217,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "api_error",
+          "error": "Ollama /api/chat HTTP 500: {\"error\":\"model runner has unexpectedly stopped, this may be due to resource limitations or an internal error, check ollama server logs for details\"}",
+          "ms": 927
+        },
+        {
+          "status": "completed",
+          "ms": 48909
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "layout",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "8fa37a8a92f3c0df7b62486f7e84cae87816fe66c7f1f922c1f5d4a98af39a62",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": true,
+      "promptTokens": 1226,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 3636
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "question_only",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "67c8dafad57e03c8c506df727fb6d9002d63a0e0d6b725077a0dd324021437dd",
+      "status": "completed",
+      "answer": "Sort",
+      "correct": false,
+      "promptTokens": 80,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 2811
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "question_only",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "aacf3c73399ac63ede791209e7649967ff34cc614ab345e723d642cab3b2e3fc",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": true,
+      "promptTokens": 89,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 3620
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "aria",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "c8a3fe41b64cb98bb646a624acd391fc756afddc81be168477b51f82b2c6fee8",
+      "status": "completed",
+      "answer": "Shop All",
+      "correct": false,
+      "promptTokens": 5219,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 135303
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "aria",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "ebf53768b71bf18bfd9fab825c4b3515c20a373d3486c12db9dca2c339c61dfc",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": true,
+      "promptTokens": 5228,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 6782
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "element",
+      "condition": "html",
+      "expected": "Products",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". Which element should be clicked to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "b1f4b63081e4be3760e6c698a52a0876a556b44860f47cbd4c1a86bbc6743b97",
+      "status": "completed",
+      "answer": "Products",
+      "correct": true,
+      "promptTokens": 1217,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "api_error",
+          "error": "Ollama /api/chat HTTP 500: {\"error\":\"model runner has unexpectedly stopped, this may be due to resource limitations or an internal error, check ollama server logs for details\"}",
+          "ms": 923
+        },
+        {
+          "status": "completed",
+          "ms": 51429
+        }
+      ]
+    },
+    {
+      "id": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "html",
+      "expected": "CLICK",
+      "question": "You are a web agent. Task: \"Find wall mirrors for under $20.\". You have identified the target element: \"Products\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "694751cc57c49f5027202967d745b979d4106747d7f97d58f025907e1680daca",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": true,
+      "promptTokens": 1226,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 4535
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "links",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "8196e617bfcb9bfa33a53450b68b175439c450753818c48b1fb049f7447b62b6",
+      "status": "completed",
+      "answer": "Loan Calculator",
+      "correct": false,
+      "promptTokens": 1211,
+      "completionTokens": 4,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 34822
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "links",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "899d3e12efb42b6677bbf4912c056533502bd855ceaf0714c4d51aa8c8fb9bb6",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 1220,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 2709
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "layout",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "b69feeafe59c46b2ae912bfb805c87bfe29a287c54eacb11fd93a5f7518518c4",
+      "status": "completed",
+      "answer": "Loan Calculator",
+      "correct": false,
+      "promptTokens": 1211,
+      "completionTokens": 4,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 37250
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "layout",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "be4d7bba0c97fea3f6d699b9a0f7a19bab55f211123e42b61edcec96416d0f14",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 1220,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "api_error",
+          "error": "Ollama /api/chat HTTP 500: {\"error\":\"an error was encountered while running the model: unexpected EOF\"}",
+          "ms": 5150
+        },
+        {
+          "status": "completed",
+          "ms": 37763
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "question_only",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "38829bbd9fdabf266e0e14466370f42c07f232b8b0b2d5c9c18fd7507940db60",
+      "status": "completed",
+      "answer": "Calculate Loan",
+      "correct": false,
+      "promptTokens": 107,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 3907
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "question_only",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "0e36a0a03317e75f92f20ba99a9812cf9ef050dabe6d234d3b60540f79208aa5",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 116,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 3775
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "aria",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "17cead095a2e9b0d050eb4227a214661a02b4c7ac8cb10e51e5bd028b397c044",
+      "status": "completed",
+      "answer": "Loan Calculator",
+      "correct": false,
+      "promptTokens": 7391,
+      "completionTokens": 4,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 205330
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "aria",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "0ae251ff4d5c4cbe015e0fa9cccb3bcc00646d3745bb007a0ec568e96c3e1fca",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 7400,
+      "completionTokens": 2,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 3524
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "html",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "09c1f3691cfab76e6ab08bcd34c244314b46423987338de1dd221916db074af3",
+      "status": "completed",
+      "answer": "Loan Calculator",
+      "correct": false,
+      "promptTokens": 1211,
+      "completionTokens": 4,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 26075
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "html",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "5c05fb4d9510a3e9a1536673e2c92d949f26775bf06dac1fabe4931b87d759bb",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 1220,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 2586
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "controls",
+      "expected": "Finance",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". Which element should be used to make progress on this task? Answer with ONLY the visible text/label of that element, nothing else.",
+      "scoringType": "label",
+      "promptSha256": "5e5373ec9d5cb064717acb7046d7472218e849216fc8c4c2ab81bf0572d15079",
+      "status": "completed",
+      "answer": "Loan Calculator",
+      "correct": false,
+      "promptTokens": 1211,
+      "completionTokens": 4,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "api_error",
+          "error": "Ollama /api/chat HTTP 500: {\"error\":\"an error was encountered while running the model: unexpected EOF\"}",
+          "ms": 61959
+        },
+        {
+          "status": "completed",
+          "ms": 28282
+        }
+      ]
+    },
+    {
+      "id": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "controls",
+      "expected": "HOVER",
+      "question": "You are a web agent. Task: \"calculate a car loan payment for a $25000 car with a $5000 down payment and 12 percent interest rate for 48 months.\". You have identified the target element: \"Finance\". Which type of interaction should be performed on it? Answer with ONLY one word: CLICK, TYPE, SELECT, or HOVER.",
+      "scoringType": "action",
+      "promptSha256": "7012a67be7b0fd34ffeba362309cf1b0fe1351558711600a07ccf59a1b44291a",
+      "status": "completed",
+      "answer": "CLICK",
+      "correct": false,
+      "promptTokens": 1220,
+      "completionTokens": 3,
+      "doneReason": "stop",
+      "attempts": [
+        {
+          "status": "completed",
+          "ms": 1709
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "task": "element",
+      "condition": "controls",
+      "bothRight": 1,
+      "bothWrong": 1,
+      "onlyHtml": 0,
+      "onlyVariant": 1,
+      "excluded": 0
+    },
+    {
+      "task": "element",
+      "condition": "links",
+      "bothRight": 1,
+      "bothWrong": 2,
+      "onlyHtml": 0,
+      "onlyVariant": 0,
+      "excluded": 0
+    },
+    {
+      "task": "element",
+      "condition": "layout",
+      "bothRight": 1,
+      "bothWrong": 2,
+      "onlyHtml": 0,
+      "onlyVariant": 0,
+      "excluded": 0
+    },
+    {
+      "task": "element",
+      "condition": "question_only",
+      "bothRight": 0,
+      "bothWrong": 2,
+      "onlyHtml": 1,
+      "onlyVariant": 0,
+      "excluded": 0
+    },
+    {
+      "task": "element",
+      "condition": "aria",
+      "bothRight": 0,
+      "bothWrong": 2,
+      "onlyHtml": 1,
+      "onlyVariant": 0,
+      "excluded": 0
+    },
+    {
+      "task": "actiontype",
+      "condition": "controls",
+      "bothRight": 1,
+      "bothWrong": 2,
+      "onlyHtml": 0,
+      "onlyVariant": 0,
+      "excluded": 0
+    },
+    {
+      "task": "actiontype",
+      "condition": "links",
+      "bothRight": 1,
+      "bothWrong": 2,
+      "onlyHtml": 0,
+      "onlyVariant": 0,
+      "excluded": 0
+    },
+    {
+      "task": "actiontype",
+      "condition": "layout",
+      "bothRight": 1,
+      "bothWrong": 2,
+      "onlyHtml": 0,
+      "onlyVariant": 0,
+      "excluded": 0
+    },
+    {
+      "task": "actiontype",
+      "condition": "question_only",
+      "bothRight": 1,
+      "bothWrong": 2,
+      "onlyHtml": 0,
+      "onlyVariant": 0,
+      "excluded": 0
+    },
+    {
+      "task": "actiontype",
+      "condition": "aria",
+      "bothRight": 1,
+      "bothWrong": 2,
+      "onlyHtml": 0,
+      "onlyVariant": 0,
+      "excluded": 0
+    }
+  ],
+  "finishedAt": "2026-12-07T05:56:28.535Z",
+  "runtimeChecks": [
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1449,
+      "finalSequenceTokens": 1451,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "element",
+      "condition": "html",
+      "promptSha256": "fdb28f12ed6c3f0422b95e55d1ea7283349370bb370e60bd79704f98ba4d7daf"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1458,
+      "finalSequenceTokens": 1459,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "html",
+      "promptSha256": "89cd7c2ee17ac793b0a709a0f11d095f800d1f861bb71bf64a62d349026278fe"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1449,
+      "finalSequenceTokens": 1451,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "element",
+      "condition": "controls",
+      "promptSha256": "11a0b46490f37d56b5dcae7c1fa98fe75f64003fa9d74782217c975a5f4a1ae6"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1458,
+      "finalSequenceTokens": 1459,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "controls",
+      "promptSha256": "0db8f4bc3613f4819394ff7dac39a66dcc9ff258725d32f646bd8ecad225354e"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1449,
+      "finalSequenceTokens": 1450,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "element",
+      "condition": "links",
+      "promptSha256": "e7128bac906cacd3e157f3d9ab12af48c9b49ce43b707a5592da97f43af719f8"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1458,
+      "finalSequenceTokens": 1459,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "links",
+      "promptSha256": "91bc2862c7d79ab7cf81a017fe3757f52e2ea44ab9e7af24c1ee2dbc56162290"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1449,
+      "finalSequenceTokens": 1451,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "element",
+      "condition": "layout",
+      "promptSha256": "b6dd6fd067e0aa7de9f62d27a14de893d132e7b9b6e0afb5f91fbf9dd6ca0ef1"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1458,
+      "finalSequenceTokens": 1460,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "layout",
+      "promptSha256": "b51c2b97330207d90b1a175beba32e097c98c32847c0a6b400dd2ce506eade42"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 93,
+      "finalSequenceTokens": 95,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "element",
+      "condition": "question_only",
+      "promptSha256": "dc07dceb3fc62c3b7cb0c7372319eb340bc25e3c28c57ab218f01c366f9f5cb4"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 102,
+      "finalSequenceTokens": 104,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "question_only",
+      "promptSha256": "1e2984b0205ae82316737f7801cef82f475ed3b173454a4df288151a89298aa2"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 3891,
+      "finalSequenceTokens": 3892,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "element",
+      "condition": "aria",
+      "promptSha256": "6b1c909cc8d9941a2dfcecc72dbe9123703a4852ec24be1069bc6ddfcca82ad3"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 3900,
+      "finalSequenceTokens": 3902,
+      "truncated": 0,
+      "caseId": "06_shopping_menards",
+      "task": "actiontype",
+      "condition": "aria",
+      "promptSha256": "8ea8fc3902f01e2c6499e0443022c2a9c7ccabe5858bc25ef549f0ab31cd67d7"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1217,
+      "finalSequenceTokens": 1219,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "element",
+      "condition": "controls",
+      "promptSha256": "b4a06be4f43a540562650c1b621c10b8f40231f0b9ed92c50561d0c9c8657332"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1226,
+      "finalSequenceTokens": 1228,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "controls",
+      "promptSha256": "ca57823d701f9dc318bfbe4f9f50fb3d6ad3e65749b39aea0b1ef8bdadedf44b"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1217,
+      "finalSequenceTokens": 1219,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "element",
+      "condition": "links",
+      "promptSha256": "9477efe8ce25a5249186b1d88c7ab4554a9d7c47a740920ced6d9a62a98298b6"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1226,
+      "finalSequenceTokens": 1228,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "links",
+      "promptSha256": "8d655a6574e476113866bc1eeacd3540ee8d0ef71d321c0d5334da22f760c2a9"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1217,
+      "finalSequenceTokens": 1219,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "element",
+      "condition": "layout",
+      "promptSha256": "0579198c414e5c6bfcc0c34fb78195e4d775c0a0c0f7478e9de40f5d5fcf64e9"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1226,
+      "finalSequenceTokens": 1228,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "layout",
+      "promptSha256": "8fa37a8a92f3c0df7b62486f7e84cae87816fe66c7f1f922c1f5d4a98af39a62"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 80,
+      "finalSequenceTokens": 82,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "element",
+      "condition": "question_only",
+      "promptSha256": "67c8dafad57e03c8c506df727fb6d9002d63a0e0d6b725077a0dd324021437dd"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 89,
+      "finalSequenceTokens": 91,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "question_only",
+      "promptSha256": "aacf3c73399ac63ede791209e7649967ff34cc614ab345e723d642cab3b2e3fc"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 5219,
+      "finalSequenceTokens": 5221,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "element",
+      "condition": "aria",
+      "promptSha256": "c8a3fe41b64cb98bb646a624acd391fc756afddc81be168477b51f82b2c6fee8"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 5228,
+      "finalSequenceTokens": 5230,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "aria",
+      "promptSha256": "ebf53768b71bf18bfd9fab825c4b3515c20a373d3486c12db9dca2c339c61dfc"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1217,
+      "finalSequenceTokens": 1219,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "element",
+      "condition": "html",
+      "promptSha256": "b1f4b63081e4be3760e6c698a52a0876a556b44860f47cbd4c1a86bbc6743b97"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1226,
+      "finalSequenceTokens": 1228,
+      "truncated": 0,
+      "caseId": "11_shopping_ikea",
+      "task": "actiontype",
+      "condition": "html",
+      "promptSha256": "694751cc57c49f5027202967d745b979d4106747d7f97d58f025907e1680daca"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1211,
+      "finalSequenceTokens": 1214,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "links",
+      "promptSha256": "8196e617bfcb9bfa33a53450b68b175439c450753818c48b1fb049f7447b62b6"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1220,
+      "finalSequenceTokens": 1222,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "links",
+      "promptSha256": "899d3e12efb42b6677bbf4912c056533502bd855ceaf0714c4d51aa8c8fb9bb6"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1211,
+      "finalSequenceTokens": 1214,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "layout",
+      "promptSha256": "b69feeafe59c46b2ae912bfb805c87bfe29a287c54eacb11fd93a5f7518518c4"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1220,
+      "finalSequenceTokens": 1222,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "layout",
+      "promptSha256": "be4d7bba0c97fea3f6d699b9a0f7a19bab55f211123e42b61edcec96416d0f14"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 107,
+      "finalSequenceTokens": 109,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "question_only",
+      "promptSha256": "38829bbd9fdabf266e0e14466370f42c07f232b8b0b2d5c9c18fd7507940db60"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 116,
+      "finalSequenceTokens": 118,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "question_only",
+      "promptSha256": "0e36a0a03317e75f92f20ba99a9812cf9ef050dabe6d234d3b60540f79208aa5"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 7391,
+      "finalSequenceTokens": 7394,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "aria",
+      "promptSha256": "17cead095a2e9b0d050eb4227a214661a02b4c7ac8cb10e51e5bd028b397c044"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 7400,
+      "finalSequenceTokens": 7401,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "aria",
+      "promptSha256": "0ae251ff4d5c4cbe015e0fa9cccb3bcc00646d3745bb007a0ec568e96c3e1fca"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1211,
+      "finalSequenceTokens": 1214,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "html",
+      "promptSha256": "09c1f3691cfab76e6ab08bcd34c244314b46423987338de1dd221916db074af3"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1220,
+      "finalSequenceTokens": 1222,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "html",
+      "promptSha256": "5c05fb4d9510a3e9a1536673e2c92d949f26775bf06dac1fabe4931b87d759bb"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1211,
+      "finalSequenceTokens": 1214,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "element",
+      "condition": "controls",
+      "promptSha256": "5e5373ec9d5cb064717acb7046d7472218e849216fc8c4c2ab81bf0572d15079"
+    },
+    {
+      "effectiveContext": 8192,
+      "inputTokens": 1220,
+      "finalSequenceTokens": 1222,
+      "truncated": 0,
+      "caseId": "09_shopping_cargurus",
+      "task": "actiontype",
+      "condition": "controls",
+      "promptSha256": "7012a67be7b0fd34ffeba362309cf1b0fe1351558711600a07ccf59a1b44291a"
+    }
+  ],
+  "runtimeAligned": true,
+  "runtimeWarnings": [],
+  "noTruncationVerified": true,
+  "reversedOrderConfirmation": {
+    "model": "gemma3:4b",
+    "modelDigest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+    "ollamaVersion": "0.40.21",
+    "options": {
+      "num_ctx": 8192,
+      "temperature": 0,
+      "seed": 42,
+      "num_predict": 64
+    },
+    "rows": [
+      {
+        "id": "06_shopping_menards",
+        "task": "element",
+        "condition": "controls",
+        "expected": "Departments",
+        "answer": "Departments",
+        "originalAnswer": "Departments",
+        "correct": true,
+        "sameAnswer": true,
+        "promptSha256": "11a0b46490f37d56b5dcae7c1fa98fe75f64003fa9d74782217c975a5f4a1ae6",
+        "promptTokens": 1449
+      },
+      {
+        "id": "06_shopping_menards",
+        "task": "element",
+        "condition": "html",
+        "expected": "Departments",
+        "answer": "Search",
+        "originalAnswer": "Search",
+        "correct": false,
+        "sameAnswer": true,
+        "promptSha256": "fdb28f12ed6c3f0422b95e55d1ea7283349370bb370e60bd79704f98ba4d7daf",
+        "promptTokens": 1449
+      }
+    ],
+    "noTruncationVerified": true
+  }
+}
