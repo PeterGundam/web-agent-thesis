@@ -14,7 +14,8 @@
     "fairness:test": "node structure-fairness-test.js",
     "test": "node --test tests/*.test.js",
     "probe:ollama-context": "node scripts/probe-ollama-context.js",
-    "pilot:mind2web": "node scripts/run-mind2web-pilot.js"
+    "pilot:mind2web": "node scripts/run-mind2web-pilot.js",
+    "pilot:html-tags": "node scripts/run-html-tag-ablation.js"
   },
   "dependencies": {
     "cheerio": "^1.1.0",

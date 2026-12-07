@@ -5,6 +5,7 @@ on:
       - main
       - 'refactor/**'
       - 'feat/mind2web-controlled-pilot'
+      - 'feat/mind2web-html-tag-ablation'
   pull_request:
 permissions:
   contents: read

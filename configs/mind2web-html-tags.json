@@ -1,0 +1,7 @@
+{
+  "cases": ["06_shopping_menards", "11_shopping_ikea", "09_shopping_cargurus"],
+  "budget": 3500,
+  "model": "llama3.1:8b",
+  "context": 8192,
+  "variants": ["html", "controls", "links", "layout", "question_only", "aria"]
+}
